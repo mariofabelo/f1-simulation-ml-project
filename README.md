@@ -1,4 +1,4 @@
-# F1 Dutch Grand Prix Prediction ML Project
+# F1 Grand Prix Predictions
 
 <p align="center">
   <img src="F1 Car Image Aug 27 2025 (1).png" alt="F1 Car" width="600"/>
